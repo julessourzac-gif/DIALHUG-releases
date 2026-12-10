@@ -1,2 +1,27 @@
 # DIALOMG-releases
-Dialogue Enhancement
+
+DIALOMG : channel strip dédié au dialogue (réduction de bruit, EQ dynamique, dynamique), en application autonome et en plug-in AU, VST3, CLAP et AAX.
+
+## Télécharger
+
+**Dernière version : [DIALOMG 0.1.1](https://github.com/julessourzac-gif/DIALOMG-releases/releases/tag/v0.1.1)** — [DIALOMG-0.1.1-macOS.dmg](https://github.com/julessourzac-gif/DIALOMG-releases/releases/download/v0.1.1/DIALOMG-0.1.1-macOS.dmg)
+
+macOS 11 ou plus récent, Apple Silicon. Signé et notarisé par Apple ; AAX signé PACE.
+
+SHA-256 du DMG : `c4c2c7a4377f9c8da91a238cff296c5a3698522982a84ff74b9b7ba5508ccd92`
+
+## Installer
+
+1. Ouvrez le DMG et glissez DIALOMG.app dans Applications.
+2. Double-cliquez sur « Installer les plug-ins.command » (AU, VST3, CLAP, AAX), puis relancez votre DAW.
+
+## Versions
+
+### 0.1.1 — 10 décembre 2026
+
+- EQ dynamique : la détection de parole fonctionne maintenant sur les prises à bas niveau (jusqu'à −85 dBFS au lieu de −60) ; l'EQ ne reste plus figé sur les prises brutes.
+- EQ dynamique : seuils du corps, de la présence et des sifflantes recentrés ; à réglage égal, l'EQ agit sur une prise ordinaire et plus seulement sur les cas extrêmes.
+
+### 0.1.0 — 10 décembre 2026
+
+- Première version. [Télécharger](https://github.com/julessourzac-gif/DIALOMG-releases/releases/tag/v0.1.0)
