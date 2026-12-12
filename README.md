@@ -1,6 +1,6 @@
 # DIALHUG-releases
 
-DIALHUG (anciennement DIALOMG) : channel strip dédié au dialogue (réduction de bruit, EQ dynamique, dynamique), en application autonome et en plug-in AU, VST3, CLAP et AAX.
+DIALHUG : channel strip dédié au dialogue (réduction de bruit, EQ dynamique, dynamique), en application autonome et en plug-in AU, VST3, CLAP et AAX.
 
 ## Télécharger
 
